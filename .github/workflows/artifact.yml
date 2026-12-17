@@ -18,3 +18,14 @@ jobs:
       with:
         name: hello-artifact
         path: hello.txt
+
+    - name: Download text file
+      uses: actions/download-actions@v4
+      with:
+       name: hello-artifact
+       path: ./artifact
+
+    - name: Display content of the text file
+      uses: cat ./artifacts/hello.txt
+      
+      
