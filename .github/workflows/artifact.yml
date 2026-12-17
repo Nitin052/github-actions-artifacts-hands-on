@@ -26,4 +26,4 @@ jobs:
        path: ./artifact
 
     - name: Display content of the text file
-      uses: cat ./artifacts/hello.txt
+      runs: cat ./artifacts/hello.txt
