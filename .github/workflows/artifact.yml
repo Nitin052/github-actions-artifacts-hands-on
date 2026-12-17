@@ -27,5 +27,3 @@ jobs:
 
     - name: Display content of the text file
       uses: cat ./artifacts/hello.txt
-      
-      
